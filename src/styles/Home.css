@@ -514,8 +514,8 @@
   }
   
   .quick-contact-section {
-    padding: 3rem 1.5rem;
-    margin-top: -60px;
+    padding: 3rem 1.25rem;
+    margin-top: 0;
   }
   
   .quick-contact-container,
@@ -698,9 +698,9 @@
    EXECUTIVE CREDENTIALS STRIP, PRACTICE AREAS & PROCESS
    ========================================================= */
 .credentials-strip {
-  background: linear-gradient(135deg, #071936 0%, #0f2c59 100%);
-  border-top: 1px solid rgba(212, 175, 55, 0.3);
-  border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+  background: linear-gradient(135deg, #09111e 0%, #15243c 100%);
+  border-top: 2px solid rgba(201, 162, 77, 0.45);
+  border-bottom: 2px solid rgba(201, 162, 77, 0.45);
   padding: 2.25rem 2rem;
 }
 
@@ -743,7 +743,7 @@
 /* Practice Areas Preview */
 .practice-preview-section {
   padding: 5.5rem 2rem;
-  background: #ffffff;
+  background: #faf8f5;
 }
 
 .practice-preview-grid {
@@ -754,9 +754,9 @@
 }
 
 .practice-preview-card {
-  background: #f8fafc;
-  border: 1px solid #e2e8f0;
-  border-top: 3px solid #0a2463;
+  background: #ffffff;
+  border: 1px solid #e2ddd3;
+  border-top: 3px solid #101d32;
   border-radius: 12px;
   padding: 2rem 1.75rem;
   display: flex;
@@ -766,8 +766,8 @@
 }
 
 .practice-preview-card:hover {
-  border-top-color: #d4af37;
-  box-shadow: 0 14px 30px rgba(10, 36, 99, 0.08);
+  border-top-color: #6b1d2f;
+  box-shadow: 0 14px 30px rgba(9, 17, 30, 0.08);
 }
 
 .practice-preview-icon {
@@ -849,11 +849,12 @@
 
 /* Executive Consultation CTA Banner */
 .consultation-cta-section {
-  background: linear-gradient(135deg, #071936 0%, #16376b 100%);
+  background: linear-gradient(135deg, #09111e 0%, #15243c 65%, #3d1421 100%);
   padding: 4.5rem 2rem;
   text-align: center;
   position: relative;
   overflow: hidden;
+  border-top: 2px solid rgba(201, 162, 77, 0.4);
 }
 
 .consultation-cta-box {

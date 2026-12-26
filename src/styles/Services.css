@@ -26,8 +26,8 @@
   inset: 0;
   background: linear-gradient(
     135deg,
-    rgba(8, 24, 56, 0.56) 0%,
-    rgba(5, 16, 38, 0.72) 100%
+    rgba(9, 17, 30, 0.40) 0%,
+    rgba(16, 29, 50, 0.56) 100%
   );
   z-index: 1;
 }
@@ -263,7 +263,9 @@
 
 @media (max-width: 768px) {
   .services-hero {
-    padding: 6rem 1.5rem 4rem;
+    padding: 6.5rem 1.25rem 3.5rem;
+    min-height: 42vh;
+    height: auto;
   }
   
   .services-hero h2 {
