@@ -1,11 +1,17 @@
 import { useParams, useNavigate } from "react-router-dom";
+import { motion } from "framer-motion";
 import "../styles/ServiceDetails.css";
+import {
+  VIEWPORT_CONFIG,
+  fadeUpVariants,
+  staggerContainerVariants,
+  staggerItemVariants,
+} from "../components/MotionPrimitives";
 
 export default function ServiceDetails() {
   const navigate = useNavigate();
   const { id } = useParams();
 
-  // Full service data (same as before)
   const services = [
     {
       id: "1",
@@ -126,24 +132,60 @@ export default function ServiceDetails() {
         style={{ backgroundImage: `url(${service.image})` }}
       >
         <div className="overlay"></div>
-        <h1>{service.title}</h1>
+        <motion.h1
+          variants={fadeUpVariants}
+          initial="hidden"
+          animate="visible"
+          custom={0.08}
+        >
+          {service.title}
+        </motion.h1>
       </div>
 
       {/* Content */}
       <div className="details-content">
-        <p className="overview">{service.overview}</p>
+        <motion.p
+          className="overview"
+          variants={fadeUpVariants}
+          initial="hidden"
+          whileInView="visible"
+          viewport={VIEWPORT_CONFIG}
+        >
+          {service.overview}
+        </motion.p>
 
-        <ul className="details-list">
+        <motion.ul
+          className="details-list"
+          variants={staggerContainerVariants}
+          initial="hidden"
+          whileInView="visible"
+          viewport={VIEWPORT_CONFIG}
+        >
           {service.details.map((item, index) => (
-            <li key={index}>{item}</li>
+            <motion.li key={index} variants={staggerItemVariants}>
+              {item}
+            </motion.li>
           ))}
-        </ul>
+        </motion.ul>
 
-        <p className="note">{service.note}</p>
+        <motion.p
+          className="note"
+          variants={fadeUpVariants}
+          initial="hidden"
+          whileInView="visible"
+          viewport={VIEWPORT_CONFIG}
+        >
+          {service.note}
+        </motion.p>
 
-        <button onClick={() => navigate("/services")} className="back-btn">
+        <motion.button
+          onClick={() => navigate("/services")}
+          className="back-btn"
+          whileHover={{ x: -3 }}
+          whileTap={{ scale: 0.97 }}
+        >
           ← Back to All Services
-        </button>
+        </motion.button>
       </div>
     </section>
   );

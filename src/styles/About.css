@@ -7,31 +7,24 @@
 /* Hero Section */
 .about-hero {
   position: relative;
-  /* min-height: 40vh; */
+  min-height: 52vh;
   display: flex;
   align-items: center;
   justify-content: center;
-  background: linear-gradient(135deg, rgba(30, 58, 95, 0.96), rgba(69, 70, 73, 0.97)),
-              url('https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=1920') center/cover no-repeat;
+  background-color: #071936;
   overflow: hidden;
-  padding: 3rem;
+  padding: 7rem 2rem 4rem;
 }
 
 .about-hero-overlay {
   position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  background: 
-    radial-gradient(circle at 30% 50%, rgba(255, 215, 0, 0.15) 0%, transparent 60%),
-    radial-gradient(circle at 70% 50%, rgba(255, 255, 255, 0.08) 0%, transparent 60%);
-  animation: floatAnimation 12s ease-in-out infinite;
-}
-
-@keyframes floatAnimation {
-  0%, 100% { transform: translate(0, 0); }
-  50% { transform: translate(-20px, 10px); }
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(8, 24, 56, 0.58) 0%,
+    rgba(5, 16, 38, 0.72) 100%
+  );
+  z-index: 1;
 }
 
 .about-hero-content {
@@ -39,8 +32,7 @@
   z-index: 2;
   text-align: center;
   max-width: 900px;
-  padding: 3rem 2rem;
-  animation: fadeInUp 1s ease-out;
+  padding: 2rem;
 }
 
 @keyframes fadeInUp {
